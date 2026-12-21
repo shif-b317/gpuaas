@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+alembic
+psycopg2-binary
+passlib[argon2]
+python-jose[cryptography]
+psutil
+pytest
