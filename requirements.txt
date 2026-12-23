@@ -8,3 +8,7 @@ passlib[argon2]
 python-jose[cryptography]
 psutil
 pytest
+
+SQLAlchemy==2.1.10
+
+
